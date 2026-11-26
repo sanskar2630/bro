@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sanskar Studios — 3D Multiplayer</title>
+<link rel="stylesheet" href="/style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+</head>
+<body>
+<div id="hud">
+  <div class="brand">SANSKAR <span>STUDIOS</span><small>3D MULTIPLAYER TEST BUILD 0.3</small></div>
+  <div class="connect">
+    <input id="playerName" maxlength="16" placeholder="Player name" value="Player">
+    <input id="roomCode" maxlength="12" placeholder="ROOM CODE">
+    <button id="createBtn">CREATE ROOM</button><button id="joinBtn">JOIN</button>
+    <button id="leaveBtn" class="muted">LEAVE</button>
+  </div>
+  <div id="status">Not connected · create a room or join a friend's room</div>
+  <div id="stats">PING: -- · MODE: WEBRTC P2P</div>
+</div>
+<div id="help">WASD move · Mouse drag orbit · E enter/exit vehicle · Shift boost</div>
+<div id="toast"></div>
+<script type="module" src="/game.js"></script>
+</body></html>

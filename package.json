@@ -1,0 +1,9 @@
+{
+  "name": "sanskar-studios-3d-multiplayer",
+  "version": "0.3.0",
+  "private": true,
+  "description": "A small 3D multiplayer open-world prototype using WebRTC peer-to-peer data channels.",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": { "ws": "^8.18.0" }
+}
